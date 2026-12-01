@@ -1,1 +1,2 @@
-*.apk
+# Allow release APK for direct native update prompt
+
