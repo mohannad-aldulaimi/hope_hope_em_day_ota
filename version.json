@@ -1,9 +1,9 @@
 {
   "channel": "release",
-  "versionCode": 21,
-  "versionName": "1.0.20",
-  "timestamp": 1795263079798,
-  "sha256": "92e70db4e486d9b7e12231532cf3437b4c124dcfd8eda54ca1d7f4648b5f1456",
-  "fileSize": 207552,
+  "versionCode": 22,
+  "versionName": "1.0.21",
+  "timestamp": 1796107891054,
+  "sha256": "72e1d4de8915b5739795b3cd92d677f4829c2c79077a0a0993ca1213edc89f46",
+  "fileSize": 207536,
   "url": "https://raw.githubusercontent.com/mohannad-aldulaimi/hope_hope_em_day_ota/refs/heads/main/app.bin"
 }
