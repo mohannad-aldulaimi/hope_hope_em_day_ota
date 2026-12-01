@@ -1,9 +1,10 @@
 {
   "channel": "release",
-  "versionCode": 22,
-  "versionName": "1.0.21",
-  "timestamp": 1796107891054,
-  "sha256": "72e1d4de8915b5739795b3cd92d677f4829c2c79077a0a0993ca1213edc89f46",
-  "fileSize": 207536,
-  "url": "https://raw.githubusercontent.com/mohannad-aldulaimi/hope_hope_em_day_ota/refs/heads/main/app.bin"
+  "versionCode": 23,
+  "versionName": "1.0.22",
+  "timestamp": 1796108430221,
+  "sha256": "a65a57e1e7fbd2627e4040069fffa0e3de7f78c711272c482b23cd4662f2f90d",
+  "fileSize": 207744,
+  "url": "https://raw.githubusercontent.com/mohannad-aldulaimi/hope_hope_em_day_ota/refs/heads/main/app.bin",
+  "hospitalTokenEnc": "n1kNJ92dLJHauJWVKRFdZ9WO1dUMJJXM6ZUW2l0MTRnVVNWN44WTxgHZaJlbJxmQDhHMXpXYLNVMZhUMDBlcqF0bCNlWXN0dIhTLMZUcwdUN1EzbzRnUuB3bylUOM1iRBN1UNF0RBFkUBlUWnNUZTxWMxt2ZilGU5MDMv8SM"
 }
