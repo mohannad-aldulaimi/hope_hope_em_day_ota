@@ -1,13 +1,14 @@
 {
   "channel": "release",
-  "versionCode": 25,
-  "versionName": "1.0.24",
-  "timestamp": 1796719378263,
-  "sha256": "953c8657718f205b794d7f2c1d7fb70f30a8c220e9e7f2f61ce72c586a30a3f3",
-  "fileSize": 207952,
+  "versionCode": 26,
+  "versionName": "1.0.25",
+  "timestamp": 1798626134167,
+  "sha256": "c112bb5b309fb40a2291af7ef82992e00b983989e50ca37a4a6682da6d8262b1",
+  "fileSize": 208272,
   "url": "https://raw.githubusercontent.com/mohannad-aldulaimi/hope_hope_em_day_ota/refs/heads/main/app.bin",
   "latestApkVersionCode": 2,
   "apkVersionName": "2.0",
   "apkDownloadUrl": "https://raw.githubusercontent.com/mohannad-aldulaimi/hope_hope_em_day_ota/refs/heads/main/app-release.apk",
-  "hospitalTokenEnc": "nFkayN3VLNlZ2UDTtNzX2xGOTBDZuplexllWwAHeK9FczNXOipkRtUTV2ZXb2ljVBxkQrJWRwJWcwQlR0g2VvZ0QZ1SdUl2NkF0YtQjR3JkZwBXQyZFezgXUylUOM1iRBN1UNF0RBFkUBlUWnNUQRR2VqNVUPF0S5MDMv8SM"
+  "hospitalTokenEnc": "nFkayN3VLNlZ2UDTtNzX2xGOTBDZuplexllWwAHeK9FczNXOipkRtUTV2ZXb2ljVBxkQrJWRwJWcwQlR0g2VvZ0QZ1SdUl2NkF0YtQjR3JkZwBXQyZFezgXUylUOM1iRBN1UNF0RBFkUBlUWnNUQRR2VqNVUPF0S5MDMv8SM",
+  "proxyUrlEnc": "jVGel9ycSNFc2cneCRGNx91MahVRupXWrhUTh90QyEnMyJGcvhVe5tkZ0Q0VZFDOChkdmV0U20ySkRDMKdmblVzUyxkV4J2Y5Z2SB9ycvM3byNWYt9SbvNmLlx2Zv92ZuQHcpJ3Yz9yL6MHc0RHa"
 }
